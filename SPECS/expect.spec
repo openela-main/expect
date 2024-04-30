@@ -5,7 +5,7 @@
 Summary: A program-script interaction and testing utility
 Name: expect
 Version: %{majorver}
-Release: 15%{?dist}
+Release: 16%{?dist}
 License: Public Domain
 URL: https://core.tcl.tk/expect/index
 Source: http://downloads.sourceforge.net/%{name}/%{name}%{version}.tar.gz
@@ -184,6 +184,10 @@ chrpath --delete $RPM_BUILD_ROOT%{_libdir}/libexpect%{version}.so
 %{_mandir}/man1/tknewsbiff.1*
 
 %changelog
+* Mon Feb 05 2024 Vitezslav Crhonek <vcrhonek@redhat.com> - 5.45.4-16
+- Rebuilt for -devel add to CRB
+  Resolves: RHEL-18979
+
 * Mon Aug 09 2021 Mohan Boddu <mboddu@redhat.com> - 5.45.4-15
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
